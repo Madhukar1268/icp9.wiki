@@ -6,3 +6,4 @@ we need to create our own database and register it with a name.Then we need to c
 We need to enable the data api access button
 Next we need to install the mongodb using nodejs command prompt.Apart from it we need to download all the modules which is necessary for it.
 Then wee need to download the source code and we need to replace the api key value and user url and also the details as per the icp9.
+The output is like this and the data is stored in the database.
